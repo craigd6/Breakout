@@ -35,7 +35,7 @@ import matplotlib.pyplot as plt
 from scipy.stats import linregress
 import streamlit as st
 
-from streamlit.runtime.scriptrunner.script_run_context import get_script_run_ctx
+
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(APP_DIR, "data")
